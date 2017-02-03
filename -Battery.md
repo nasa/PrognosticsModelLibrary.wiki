@@ -1,0 +1,1 @@
+Description of the electrochemistry-based battery model.
