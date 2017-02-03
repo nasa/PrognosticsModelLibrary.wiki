@@ -8,7 +8,7 @@ For a list of available models, see the [[Model Library]] page.
 The Prognostics Model Library is implemented in MATLAB. The implementation consists of a set of utilities for defining a model (specifying variables, parameters, and equations), simulating the model, and embedding it within common model-based prognostics algorithms. A user can use existing models within the library or construct new models with the provided framework.
 
 To learn how to create model objects, see
-- [[Model Class]]
-- [[Prognostics Model Class]]
+- [[Model]]
+- [[PrognosticsModel]]
 
 
