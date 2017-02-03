@@ -1,0 +1,1 @@
+Description of the electric circuit equivalent battery model.
