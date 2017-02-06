@@ -1,4 +1,3 @@
-# Model
 Class for defining a general time-variant state space model.
 
 ## Description
@@ -26,4 +25,4 @@ The process and sensor noise variances are represented by vectors. When using th
 -   plotInputs - Plot given input trajectories
 -   plotOutputs - Plot given output trajectories
 
-See also [PrognosticsModel].
+See also [[PrognosticsModel]].
