@@ -1,1 +1,3 @@
-Description of the electric circuit equivalent battery model.
+This implements the model described in the following paper:
+
+M. Daigle and S. Sankararaman, "[Advanced Methods for Determining Prediction Uncertainty in Model-Based Prognostics with Application to Planetary Rovers](http://matthewjdaigle.com/pubs/DaigleEtAl-PredictionUncertainty-PHM2013.pdf)," Annual Conference of the Prognostics and Health Management Society 2013, pp. 262-274, New Orleans, LA, October 2013.
